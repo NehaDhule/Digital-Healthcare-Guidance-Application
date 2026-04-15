@@ -1,5 +1,18 @@
 {
-  "dependencies": {
-    "gapi-script": "^1.2.0"
-  }
+    "name": "digital-health-app",
+    "version": "1.0.0",
+    "description": "Digital Health Guidance Application - Full Stack",
+    "type": "module",
+    "scripts": {
+        "build": "cd client && yarn install && yarn build && cd ../server && yarn install",
+        "start": "cd server && yarn start",
+        "dev": "cd server && yarn dev",
+        "install-all": "cd client && yarn install && cd ../server && yarn install"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "dependencies": {
+        "gapi-script": "^1.2.0"
+    }
 }
